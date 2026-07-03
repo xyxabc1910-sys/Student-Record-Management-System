@@ -1,0 +1,6 @@
+101,Anushka Sawner,18,CSE
+102,Archit Koshta,19,CSE
+103,Kinsey Mangal,18,CSE
+104,Hardik Sachdeva,19,CSE
+105,Drishti Tokkar,19,CSE
+106,Priyanshi Sharma,18,CSE
